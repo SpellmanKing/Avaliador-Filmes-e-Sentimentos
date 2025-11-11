@@ -75,4 +75,4 @@ Este projeto está sob a licença MIT.
 
 ## Idealizador do Projeto
 
-[SpellmanKing](www.linkedin.com/in/c-spellmank)
+[SpellmanKing](https://www.linkedin.com/in/c-spellmank)
